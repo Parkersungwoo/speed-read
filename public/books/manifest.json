@@ -1,0 +1,14 @@
+{
+  "books": [
+    {
+        "filename": "designing-data-intensive-applications.pdf",
+        "title": "Designing Data-Intensive Applications",
+        "author": "Martin Kleppmann"
+    },
+    {
+        "filename": "the-art-of-thinking-clearly.pdf",
+        "title": "The Art of Thinking Clearly",
+        "author": "Rolf Dobelli"
+    }
+  ]
+}

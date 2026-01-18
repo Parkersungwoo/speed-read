@@ -1,0 +1,109 @@
+.word-display {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+  width: 100%;
+  position: relative;
+  user-select: none;
+}
+
+.guide-line {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  max-width: 800px;
+  padding: 0 40px;
+}
+
+.guide-line-left,
+.guide-line-right {
+  flex: 1;
+  height: 1px;
+  background: var(--border);
+}
+
+.guide-marker {
+  width: 1px;
+  height: 24px;
+  background: var(--border);
+  margin: 0 2px;
+}
+
+.guide-line-top {
+  margin-bottom: 60px;
+}
+
+.guide-line-top .guide-marker {
+  margin-bottom: -12px;
+}
+
+.guide-line-bottom {
+  margin-top: 60px;
+}
+
+.guide-line-bottom .guide-marker {
+  margin-top: -12px;
+}
+
+.word-container {
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  font-size: clamp(3rem, 8vw, 5rem);
+  font-weight: 400;
+  letter-spacing: 0.02em;
+  min-height: 1.2em;
+}
+
+.word-before {
+  text-align: right;
+  min-width: 2.5em;
+  color: var(--text-primary);
+}
+
+.word-orp {
+  color: var(--accent);
+  position: relative;
+}
+
+.word-after {
+  text-align: left;
+  min-width: 2.5em;
+  color: var(--text-primary);
+}
+
+.wpm-display {
+  position: absolute;
+  bottom: 40px;
+  right: 40px;
+  font-size: 1.25rem;
+  color: var(--text-secondary);
+  font-style: italic;
+}
+
+@media (max-width: 600px) {
+  .word-container {
+    font-size: 2.5rem;
+  }
+  
+  .word-before,
+  .word-after {
+    min-width: 1.5em;
+  }
+  
+  .wpm-display {
+    bottom: 20px;
+    right: 20px;
+    font-size: 1rem;
+  }
+  
+  .guide-line-top {
+    margin-bottom: 40px;
+  }
+  
+  .guide-line-bottom {
+    margin-top: 40px;
+  }
+}
